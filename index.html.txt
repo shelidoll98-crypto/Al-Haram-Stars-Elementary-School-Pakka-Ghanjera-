@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحرم سٹارز ایلیمنٹری سکول پکہ گنجیرہ</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Noto Sans Arabic', sans-serif; }
+        .bg-school-green { background-color: #0d5c3a; }
+        .text-school-green { color: #0d5c3a; }
+        .border-school-green { border-color: #0d5c3a; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white text-sm py-2 px-6 flex flex-wrap justify-between items-center">
+        <div><i class="fa-solid fa-location-dot text-amber-400 ml-1"></i> پکہ گنجیرہ، ضلع میانوالی</div>
+        <div class="space-x-4 space-x-reverse">
+            <span><i class="fa-solid fa-phone text-amber-400 ml-1"></i> 0300-1234567</span>
+            <span><i class="fa-brands fa-whatsapp text-emerald-400 ml-1"></i> 0300-1234567</span>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-lg md:text-xl font-bold text-school-green flex items-center gap-2">
+                <!-- یہاں آپ اپنے اسکول کا مونوگرام (لوگو) لگا سکتے ہیں -->
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo" class="w-10 h-10 rounded-full border border-emerald-600 p-0.5">
+                الحرم سٹارز سکول
+            </a>
+            <div class="hidden md:flex gap-6 font-semibold items-center">
+                <a href="#home" class="hover:text-emerald-700">ہوم</a>
+                <a href="#admission" class="hover:text-emerald-700">آن لائن داخلہ</a>
+                <a href="#result" class="hover:text-emerald-700">امتحانی نتائج</a>
+                <a href="#fee" class="hover:text-emerald-700">فیس چالان</a>
+                <button onclick="toggleAdminModal()" class="bg-slate-800 text-white px-3 py-1.5 rounded-lg text-sm"><i class="fa-solid fa-lock ml-1"></i> ایڈمن لاگ ان</button>
+            </div>
+            <a href="#admission" class="bg-amber-500 hover:bg-amber-600 text-white px-4 py-2 rounded-lg font-bold text-sm md:hidden">داخلہ فارم</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Professional Background Picture -->
+    <section id="home" class="relative bg-school-green text-white py-20 px-4 text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(13, 92, 58, 0.9), rgba(13, 92, 58, 0.9)), url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80');">
+        <h1 class="text-3xl md:text-5xl font-bold mb-4">الحرم سٹارز ایلیمنٹری سکول پکہ گنجیرہ</h1>
+        <p class="text-lg md:text-xl text-emerald-100 max-w-2xl mx-auto mb-8">معیاری تعلیم، بہترین اخلاقی تربیت اور روشن مستقبل کی ضمانت۔</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="#admission" class="bg-amber-500 hover:bg-amber-600 px-6 py-3 rounded-lg font-bold shadow-lg">آن لائن داخلہ فارم</a>
+            <a href="#result" class="bg-white text-school-green hover:bg-slate-100 px-6 py-3 rounded-lg font-bold shadow-lg">آن لائن رزلٹ کارڈ</a>
+        </div>
+    </section>
+
+    <!-- 1. آن لائن داخلہ فارم -->
+    <section id="admission" class="max-w-4xl mx-auto my-12 p-6 bg-white rounded-xl shadow-md mx-4 md:mx-auto">
+        <h2 class="text-2xl font-bold text-school-green border-b-2 border-school-green pb-2 mb-6 flex items-center gap-2">
+            <i class="fa-solid fa-user-plus"></i> آن لائن داخلہ فارم
+        </h2>
+        <form onsubmit="alert('داخلہ درخواست کامیابی سے جمع ہو گئی ہے!'); event.preventDefault();" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+                <label class="block text-sm font-semibold mb-1">طالب علم کا نام:</label>
+                <input type="text" required placeholder="مکمل نام درج کریں" class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-emerald-500 outline-none">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold mb-1">والد کا نام:</label>
+                <input type="text" required placeholder="والد کا نام" class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-emerald-500 outline-none">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold mb-1">کلاس:</label>
+                <select class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-emerald-500 outline-none">
+                    <option>نرسری / پلے گروپ</option>
+                    <option>کے جی (KG)</option>
+                    <option>کلاس اول (Class 1)</option>
+                    <option>کلاس دوم (Class 2)</option>
+                    <option>کلاس سوم (Class 3)</option>
+                    <option>کلاس چہارم (Class 4)</option>
+                    <option>کلاس پنجم (Class 5)</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-sm font-semibold mb-1">موبائل / واٹس ایپ نمبر:</label>
+                <input type="tel" required placeholder="03001234567" class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-emerald-500 outline-none">
+            </div>
+            <div class="md:col-span-2 mt-4">
+                <button type="submit" class="w-full bg-school-green text-white font-bold py-3 rounded-lg hover:bg-emerald-800 transition">درخواست جمع کروائیں</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- 2. امتحانی نتائج پورٹل -->
+    <section id="result" class="max-w-4xl mx-auto my-12 p-6 bg-white rounded-xl shadow-md mx-4 md:mx-auto">
+        <h2 class="text-2xl font-bold text-school-green border-b-2 border-school-green pb-2 mb-6 flex items-center gap-2">
+            <i class="fa-solid fa-graduation-cap"></i> آن لائن رزلٹ پورٹل
+        </h2>
+        <div class="flex flex-wrap gap-4 mb-6">
+            <input type="text" id="rollNo" placeholder="رول نمبر درج کریں (مثلاً: 101)" class="flex-1 p-3 border rounded-lg outline-none">
+            <button onclick="checkResult()" class="bg-amber-500 text-white font-bold px-6 py-3 rounded-lg hover:bg-amber-600">رزلٹ تلاش کریں</button>
+        </div>
+        <div id="resultCard" class="hidden border-2 border-emerald-600 p-6 rounded-lg bg-emerald-50/30">
+            <h3 class="text-xl font-bold text-school-green mb-2">طالب علم: احمد علی (رول نمبر: 101)</h3>
+            <p class="text-sm text-slate-600 mb-4">کلاس: پنجم | پوزیشن: فرسٹ</p>
+            <div class="bg-emerald-100 p-3 rounded font-bold text-emerald-800">کل نمبر: 500 | حاصل کردہ: 460 (92%) - پاس</div>
+        </div>
+    </section>
+
+    <!-- Admin Login Modal (صرف 2 مخصوص ایڈمنز کے لیے) -->
+    <div id="adminModal" class="hidden fixed inset-0 bg-black/50 z-50 flex justify-center items-center p-4">
+        <div class="bg-white p-6 rounded-xl max-w-md w-full shadow-2xl relative">
+            <button onclick="toggleAdminModal()" class="absolute top-3 left-3 text-slate-500 font-bold text-lg">&times;</button>
+            <h3 class="text-xl font-bold text-school-green mb-4"><i class="fa-solid fa-lock"></i> ایڈمنسٹریٹر لاگ ان</h3>
+            <div id="loginError" class="hidden mb-3 p-2 bg-red-100 text-red-700 text-sm rounded">یوزر نیم یا پاس ورڈ غلط ہے!</div>
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold mb-1">ایڈمن یوزر نیم:</label>
+                    <input type="text" id="adminUser" placeholder="یوزر نیم درج کریں" class="w-full p-2 border rounded-lg outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-1">پاس ورڈ:</label>
+                    <input type="password" id="adminPass" placeholder="پاس ورڈ درج کریں" class="w-full p-2 border rounded-lg outline-none">
+                </div>
+                <button onclick="verifyAdmin()" class="w-full bg-school-green text-white font-bold py-2.5 rounded-lg">لاگ ان کریں</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Data Entry Dashboard (صرف لاگ ان کے بعد ظاہر ہوگا) -->
+    <div id="adminDashboard" class="hidden max-w-4xl mx-auto my-12 p-6 bg-amber-50 border-2 border-amber-400 rounded-xl shadow-md mx-4 md:mx-auto">
+        <div class="flex justify-between items-center mb-4 border-b border-amber-300 pb-2">
+            <h2 class="text-xl font-bold text-amber-800"><i class="fa-solid fa-gauge"></i> ایڈمن ڈیٹا انٹری پینل (محفوظ)</h2>
+            <button onclick="logoutAdmin()" class="bg-red-600 text-white px-3 py-1 rounded text-sm font-bold">لاگ آؤٹ</button>
+        </div>
+        <p class="text-sm text-slate-700 mb-4">یہاں سے صرف مجاز ایڈمنز نئے طلباء کے رزلٹ یا فیس کا ریکارڈ ڈیٹا بیس میں شامل کر سکتے ہیں۔</p>
+        <div class="bg-white p-4 rounded border">
+            <h3 class="font-bold text-school-green mb-2">نیا رزلٹ داخل کریں</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <input type="text" placeholder="رول نمبر" class="p-2 border rounded text-sm">
+                <input type="text" placeholder="طالب علم کا نام" class="p-2 border rounded text-sm">
+                <input type="text" placeholder="حاصل کردہ نمبر" class="p-2 border rounded text-sm">
+            </div>
+            <button onclick="alert('نیا ریکارڈ کامیابی سے محفوظ ہو گیا!')" class="mt-3 bg-school-green text-white text-sm font-bold px-4 py-2 rounded">ڈیٹا محفوظ کریں</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white pt-10 pb-6 px-4 text-center">
+        <p class="text-sm text-slate-400 mb-2">الحرم سٹارز ایلیمنٹری سکول پکہ گنجیرہ، ضلع میانوالی</p>
+        <div class="mt-4"><button onclick="toggleAdminModal()" class="text-xs text-slate-500 hover:text-white underline">ایڈمن لاگ ان</button></div>
+        <p class="text-xs text-slate-500 mt-4">© 2026 - جملہ حقوق محفوظ ہیں۔</p>
+    </footer>
+
+    <!-- JavaScript for Admin Security -->
+    <script>
+        function toggleAdminModal() {
+            const modal = document.getElementById('adminModal');
+            modal.classList.toggle('hidden');
+        }
+
+        function verifyAdmin() {
+            const u = document.getElementById('adminUser').value.trim();
+            const p = document.getElementById('adminPass').value.trim();
+
+            // یہاں آپ اپنے 2 مخصوص ایڈمنز کے نام اور پاس ورڈ سیٹ کر سکتے ہیں
+            const admin1User = "principal";
+            const admin1Pass = "AlHaram123";
+
+            const admin2User = "accountant";
+            const admin2Pass = "Star456";
+
+            if ((u === admin1User && p === admin1Pass) || (u === admin2User && p === admin2Pass)) {
+                toggleAdminModal();
+                document.getElementById('adminDashboard').classList.remove('hidden');
+                alert("خوش آمدید! آپ کامیابی سے لاگ ان ہو گئے ہیں۔");
+                window.location.hash = "#adminDashboard";
+            } else {
+                document.getElementById('loginError').classList.remove('hidden');
+            }
+        }
+
+        function logoutAdmin() {
+            document.getElementById('adminDashboard').classList.add('hidden');
+            alert("آپ لاگ آؤٹ ہو چکے ہیں۔");
+        }
+
+        function checkResult() {
+            const r = document.getElementById('rollNo').value;
+            if(r) { document.getElementById('resultCard').classList.remove('hidden'); }
+            else { alert("برائے مہربانی رول نمبر درج کریں!"); }
+        }
+    </script>
+</body>
+</html>
